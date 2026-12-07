@@ -3,7 +3,7 @@ layout: post
 title:  "【快客攻略】地心银河、亿年化石与西海岸海钓：怀托摩至马罗科帕2日深度探险"
 author: August
 categories: [ 游, 渔，陟 ]
-image: assets/images/waitomo-marokopa-2day.jpg
+image: assets/images/WaitomoCamp.png
 tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快客旅行 ]
 ---
 
