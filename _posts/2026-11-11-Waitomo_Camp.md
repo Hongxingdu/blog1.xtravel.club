@@ -39,7 +39,7 @@ tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快
 
 地图版：
 
-
+<iframe src="https://www.google.com/maps/d/u/0/embed?mid=18dduokXhBXYimcuSG6JK2wiWRLsQbvE&ehbc=2E312F" width="640" height="100%"></iframe>
 
 ---
 
