@@ -7,7 +7,7 @@ image: assets/images/waitomo-marokopa-2day.jpg
 tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快客旅行 ]
 ---
 
-【快客攻略：地心银河、亿年化石与西海岸海钓：怀托摩至马罗科帕2日深度探险】厌倦了走马观花的常规打卡？这条从**怀托摩（Waitomo）**一路向西直抵狂野塔斯曼海岸**马罗科帕（Marokopa）**的 2 日小众环线，堪称“一步一重天”的奇幻之旅! 两天时间里，你将化身地心探险家、远古考古学家与海边垂钓客：白天钻进亿万年形成的地下溶洞仰望“星河”，穿越《指环王》般的原始森林与暗河峡谷；傍晚在狂野的西海岸河口甩竿海钓，甚至在退潮的黑沙滩上亲手触摸两亿年前的远古化石；第二天再与国宝奇异鸟（Kiwi）面对面，一路沿着森林溪流满载而归。详情访问：
+【快客攻略：地心银河、亿年化石与西海岸海钓：怀托摩至马罗科帕2日深度探险】厌倦了走马观花的常规打卡？这条从**怀托摩（Waitomo）**一路向西直抵狂野塔斯曼海岸**马罗科帕（Marokopa）**的 2 日小众环线，堪称“一步一重天”的奇幻之旅! 两天时间里，你将化身地心探险家、远古考古学家与海边垂钓客：白天钻进亿万年形成的地下溶洞仰望“星河”，穿越《指环王》般的原始森林与暗河峡谷；傍晚在狂野的西海岸河口甩竿海钓，甚至在退潮的黑沙滩上亲手触摸两亿年前的远古化石；第二天再与国宝奇异鸟（Kiwi）面对面，一路沿着森林溪流满载而归。详情访问：[https://blog1.xtravel.club/Waitomo_Camp/](https://blog1.xtravel.club/Waitomo_Camp/)
 
 ---
 
@@ -39,7 +39,7 @@ tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快
 
 地图版：
 
-<iframe src="https://www.google.com/maps/d/u/0/embed?mid=18dduokXhBXYimcuSG6JK2wiWRLsQbvE&ehbc=2E312F" width="640" height="100%"></iframe>
+<iframe src="https://www.google.com/maps/d/u/0/embed?mid=18dduokXhBXYimcuSG6JK2wiWRLsQbvE&ehbc=2E312F" width="100%" height="640"></iframe>
 
 ---
 
