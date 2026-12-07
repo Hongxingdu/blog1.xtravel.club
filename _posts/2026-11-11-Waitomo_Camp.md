@@ -148,5 +148,5 @@ PO Box 107129 Auckland Airport
 
 Mobile/手机：022 496 4978  
 Email/邮箱：info@xtravel.club  
-Web /网站：[http://xtravel.club](http://xtravel.club) 
+Web /网站：[http://xtravel.club](http://xtravel.club)  
 微信号/QQ： 496 4978  
