@@ -32,6 +32,7 @@ tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快
 
 * **第一站：Waitomo Glowworm Caves（怀托摩萤火虫洞｜约 1.5 小时）**
   作为行程的震撼开篇，跟随向导步入有着三千万年历史的地下石灰岩溶洞。最令人屏息的时刻莫过于坐上平底小船，在伸手不见五指的地下暗河中静静漂流——抬头望去，成千上万只新西兰特有蓝光萤火虫在洞顶交织出璀璨的蓝色银河。*(注：洞内严禁拍照摄像，门票建议提前网购锁定上午场次)*。
+  
 ![Waitomo Caves](../assets/images/glowworm.png)
 
 * **第二站：Ruakuri Bush Walk（鲁阿库里森林步道｜约 2 小时）**
@@ -62,12 +63,14 @@ tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快
 
 * **第七站：入住 Marokopa Holiday Park & 河口海钓**
   傍晚抵达西海岸河口旁的 **Marokopa Holiday Park** 办理入住,一定要提前买好门禁卡。这里有**[独家秘籍](https://ko-fi.com/s/2bd7d4d4be)**，点击下载我们的行程包查看详情。
+
   ![ Marokopa Holiday Park](../assets/images/marokopaHolidayPark.jpg)
   
   安顿好后，趁着天色未暗，直接拎起鱼竿前往 Marokopa River 河口或海滩边缘抛竿！这里是西海岸著名的野钓点，涨潮前后常有成群的 **Kahawai（新西兰人民鱼）**、Snapper 或 Trevally 巡游觅食。
 
 * **第八站（视时间与潮汐而定）：Kiritehere Beach 寻化石（约 1 小时）**
   如果抵达得早且正好赶上[退潮](https://tides4fishing.com/nz/waikato/kiritehere-beach/forecast/tides) ，强烈建议往南开几分钟去 **Kiritehere Beach**。这片狂野的原生态黑沙滩拥有两亿多年前（三叠纪时期）的古老海床岩层，在退潮露出的礁石上仔细寻找，很容易就能发现清晰的远古贝壳（Monotis）化石印记。*(注意：保护自然遗产，拍照观赏即可，切勿敲凿带走)*。
+
 ![Kiritehere Beach](../assets/images/KiritehereBeachFossil.jpg)
 ---
 
@@ -78,15 +81,20 @@ tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快
 
 * **第一站：Waitomo Lookout Point（怀托摩观景台｜约 15 分钟）**
   沿着原路折返至怀托摩小镇高处，在观景台稍作停留。这里视野极其开阔，连绵起伏的绿色丘陵与独特的喀斯特地貌尽收眼底，是拍摄怀托摩全景的绝佳机位。
+
 ![Waitomo Lookout Point](../assets/images/WaitomoLookoutPoint.jpeg)
 
 
 * **第二站：Otorohanga Kiwi House（奥托罗杭阿奇异鸟之家｜约 1.5 小时）**
   这里是新西兰最老牌、最著名的原生鸟类保育中心。走进模拟黑夜环境的 Nocturnal House，只需让眼睛适应一两分钟黑暗，就能在毫无玻璃阻隔的矮栏边，近距离看到胖乎乎的国宝 **奇异鸟（Kiwi）** 迈着小碎步、用长喙在泥土里“咚咚咚”戳找蚯蚓！园内还能看到活化石**喙头蜥（Tuatara）**、KEA 高山鹦鹉以及多种本土珍稀林鸟。那些个头巨大、看起来吓人的鳗鱼也可以近距离欣赏。 这里有**独家秘籍**，点击下载我们的攻略查看详情。
+
 ![Otorohanga Kiwi House](../assets/images/brown-kiwi-the-otorohanga.jpg)
+
 * **第三站：Mangakara Nature Walk（曼加卡拉自然步道｜约 45 分钟）**
   北上途中顺道拐进 Pirongia 森林公园边缘的这条宝藏小径。步道沿着清澈见底的 Mangakara 溪流蜿蜒而上，沿途绿意盎然、蕨类植物茂密，还有几处小巧玲珑的林间小瀑布，走起来轻松惬意、十分洗肺。
+
 ![Mangakara Nature Walk](https://www.doc.govt.nz/thumbs/hero/contentassets/495d2a425210474a8b2e38198445ee64/mangakara-1920.jpg)
+
 * **第四站：Yarndleys Bush（亚恩德利斯原始森林｜约 1 小时）**
   旅程的最后一站，留给这座宛如《指环王》中土世界的 14 公顷原始森林秘境。走进木栈道，高达 35 米的百年 **Kahikatea（新西兰鸡毛松）** 遮天蔽日，盘根错节的巨大树根覆盖着厚厚的青苔。登上林间的木质瞭望台，听着扇尾鹟（Fantail）和图伊鸟（Tūī）的清脆鸣唱，为两天的探险画上完美句号。*(温馨提示：停车场位于 3 号公路旁前行约 200 米处，步行往返入口时请注意乡村公路高速来车，看好小朋友)*。
 
