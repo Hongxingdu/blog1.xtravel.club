@@ -16,13 +16,12 @@ img {
 	max-width:100%;
 }
 .article-post img {
-	width:100%;
-	height:min(56.25vw, 430px);
-	height:min(56.25cqi, 430px);
-	object-fit:cover;
-}
-.article-post {
-	container-type:inline-size;
+	display:block;
+	width:auto;
+	max-width:100%;
+	height:auto;
+	margin-left:auto;
+	margin-right:auto;
 }
 .tofront {
 	position:relative;
