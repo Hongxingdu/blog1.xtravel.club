@@ -17,8 +17,12 @@ img {
 }
 .article-post img {
 	width:100%;
-	aspect-ratio:16 / 9;
+	height:min(56.25vw, 430px);
+	height:min(56.25cqi, 430px);
 	object-fit:cover;
+}
+.article-post {
+	container-type:inline-size;
 }
 .tofront {
 	position:relative;
