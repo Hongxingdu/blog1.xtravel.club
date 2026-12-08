@@ -30,7 +30,7 @@ tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快
 
 ### Day 1：深入地心、追逐瀑布与狂野西海岸海钓
 
-* **第一站：Waitomo Glowworm Caves（怀托摩萤火虫洞｜约 1 小时）**
+* **第一站：Waitomo Glowworm Caves（怀托摩萤火虫洞｜约 1.5 小时）**
   作为行程的震撼开篇，跟随向导步入有着三千万年历史的地下石灰岩溶洞。最令人屏息的时刻莫过于坐上平底小船，在伸手不见五指的地下暗河中静静漂流——抬头望去，成千上万只新西兰特有蓝光萤火虫在洞顶交织出璀璨的蓝色银河。*(注：洞内严禁拍照摄像，门票建议提前网购锁定上午场次)*。
 ![Waitomo Caves](../assets/images/glowworm.png)
 
@@ -45,17 +45,17 @@ tags: [ 怀托摩, Waitomo, 萤火虫洞, 瀑布, 化石, 两日游, 亲子, 快
 ![Te Anga Boot Fence](../assets/images/Te_Anga_Boot_Fence.png)
 
 
-* **第四站：Mangapohue Natural Bridge（曼加波胡天然石桥｜约 20 分钟）**
+* **第四站：Mangapohue Natural Bridge（曼加波胡天然石桥｜约 1 小时）**
   继续向西不远，一座高达 17 米、横跨溪谷的巨大天然石灰岩拱桥巍然矗立。沿着木栈道走进石桥下方，仰望大自然的鬼斧神工。**别忘了留意步道旁岩壁上的化石展示区**——这里嵌入了清晰可见的、距今约 2500 万年前的巨型牡蛎（Oyster）化石！这里有**[独家秘籍](https://ko-fi.com/s/2bd7d4d4be)**，点击下载我们的行程包查看详情。
 
   <iframe width="100%" height="640" src="https://www.youtube.com/embed/2T__VV7U6rc" title="Short Walks – Mangapohue Natural Bridge Walk, Waikato" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-* **第五站：Piripiri Cave Walk（皮里皮里溶洞步道｜约 15 分钟）**
+* **第五站：Piripiri Cave Walk（皮里皮里溶洞步道｜约 30 分钟）**
   再往前开几分钟，穿过一小片原生树林，沿着木台阶直接走入一个未经商业开发的天然溶洞。这里没有灯光照明，**务必打开提前准备好的手电筒或头灯**，照亮洞顶垂下的钟乳石、石笋以及宛如瀑布般的流石奇观，体验一把纯粹的野外探洞乐趣。
 
 ![Piripiri Cave Walk](../assets/images/PiripiriCaveWalk.jpeg)
 
-* **第六站：Marokopa Falls（马罗科帕瀑布｜约 20 分钟）**
+* **第六站：Marokopa Falls（马罗科帕瀑布｜约 30 分钟）**
   穿过茂密的树蕨小径步行几分钟，耳边轰鸣的水声便越来越响。眼前这座高 35 米、宽阔如白色绸缎般的阶梯状瀑布，被公认为新西兰最上镜的瀑布之一。水汽扑面而来，清凉无比。
 
   ![Marokopa Falls](<../assets/images/Marokopa Falls.jpg>)
