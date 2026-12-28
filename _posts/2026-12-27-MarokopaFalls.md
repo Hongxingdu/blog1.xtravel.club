@@ -7,7 +7,7 @@ image: assets/images/Marokopa Falls.jpg
 tags: [ featured, 怀托摩, Waitomo, 瀑布, Marokopa, 徒步, 亲子, 快客旅行 ]
 ---
 
-【快客攻略：怀托摩的马罗考帕瀑布（Marokopa Falls）】从停车场出发，步行穿越长满塔瓦树（Tawa）和尼考棕榈（Nīkau）的原始森林，短短 10 分钟就能在观景台前邂逅常被誉为**“新西兰最美瀑布之一”**的震撼水幕！它高 35 米、宽 30 米，如白色绸缎般倾泻而下，将马罗考帕河一分为二，沿岸更藏着不少本地人私藏的鳟鱼垂钓点。Google 地图评分高达 4.8 分，快客五星强推！详情访问：[http://bit.ly/37P2nOr](http://bit.ly/37P2nOr)
+【快客攻略：怀托摩的马罗考帕瀑布（Marokopa Falls）】从停车场出发，步行穿越长满塔瓦树（Tawa）和尼考棕榈（Nīkau）的原始森林，短短 10 分钟就能在观景台前邂逅常被誉为**“新西兰最美瀑布之一”**的震撼水幕！它高 35 米、宽 30 米，如白色绸缎般倾泻而下，将马罗考帕河一分为二，沿岸更藏着不少本地人私藏的鳟鱼垂钓点。Google 地图评分高达 4.8 分，快客五星强推！详情访问：[https://blog1.xtravel.club/MarokopaFalls/](https://blog1.xtravel.club/MarokopaFalls/)
 
 ---
 
